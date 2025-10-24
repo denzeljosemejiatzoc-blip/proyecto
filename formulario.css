@@ -1,0 +1,38 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    background-image: url('fvid3.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    border-radius: 5rem;
+  
+}
+
+
+button {
+    
+    width: 100px;
+    padding: 6px;
+    margin: 0.9%;
+    border-radius: 10rem;
+    margin-top: 0.3%;
+}
+
+form{
+    margin-right: 20%;
+}
+
+.form-container {
+  
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #eee9e959;
+     text-align: center;
+border-radius: 10%;
+}
